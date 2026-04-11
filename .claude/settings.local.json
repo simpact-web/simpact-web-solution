@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(gh auth:*)",
+      "Bash(git --version)",
+      "Read(//c/Users/Extreme/AppData/Local/Programs//**)"
+    ]
+  }
+}
